@@ -4,10 +4,9 @@ This project compares four prompts on the same ten job snippets. Each prompt ask
 
 ## Run the notebook
 
-1. From the course’s `Week 5_Graded Mini Project Documents.zip`, copy `job_snippets.jsonl` and `golden_set.jsonl` from `AI-RAG_MP1_PromptLab/MP1_PromptLab/data/` into a `data/` folder beside `mp1_prompt_lab.ipynb`.
-2. Open the project folder in Vocareum or Jupyter using Python 3.10 or newer. Install the packages with `python -m pip install -r requirements.txt`.
-3. Set `OPENAI_API_KEY` in the environment before starting the notebook kernel. Keep the key out of the notebook and project files.
-4. Open `mp1_prompt_lab.ipynb` and run the cells in order from the project folder. The notebook reads both files in `data/`, runs 40 extraction requests, and makes 40 judge requests.
+1. Open the project folder in Vocareum or Jupyter using Python 3.10 or newer. Install the packages with `python -m pip install -r requirements.txt`.
+2. Set `OPENAI_API_KEY` in the environment before starting the notebook kernel. Keep the key out of the notebook and project files.
+3. Open `mp1_prompt_lab.ipynb` and run the cells in order from the project folder. The notebook reads both files in `data/`, runs 40 extraction requests, and makes 40 judge requests.
 
 ## Interpret the results
 
